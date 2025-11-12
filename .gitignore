@@ -1,0 +1,29 @@
+# Compiled class files
+*.class
+bin/
+
+# Log files
+*.log
+
+# Database files
+*.db
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Eclipse specific
+.classpath
+.project
+.settings/
+
+# macOS
+.DS_Store
+
+# Test output
+test-output/
